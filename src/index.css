@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Lighter, Airy Civic Theme with Soft Rounded Corners */
+    --background: 210 33% 98%;         /* #f7f9fc light airy canvas */
+    --foreground: 215 28% 18%;         /* #212c3c soft charcoal ink */
+
+    --card: 0 0% 100%;                 /* #ffffff crisp white card */
+    --card-foreground: 215 28% 18%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 28% 18%;
+
+    --primary: 214 55% 36%;            /* #29568f Lighter Civic Blue */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 25% 95%;          /* #eef2f6 soft light surface */
+    --secondary-foreground: 215 28% 18%;
+
+    --muted: 210 25% 95%;
+    --muted-foreground: 215 14% 45%;
+
+    --accent: 43 72% 52%;              /* #dca72c Warm Soft Gold */
+    --accent-foreground: 215 28% 18%;
+
+    --success: 151 75% 30%;            /* #13864f Lighter Civic Green */
+    --success-foreground: 0 0% 100%;
+
+    --warning: 42 95% 50%;
+    --warning-foreground: 215 28% 18%;
+
+    --destructive: 7 75% 52%;          /* #e03c24 Soft Red */
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 22% 88%;             /* #dae1ea soft border */
+    --input: 214 20% 78%;
+    --ring: 214 55% 36%;
+
+    --radius: 0.75rem;                 /* 12px smooth rounded corners */
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 215 28% 18%;
+    --sidebar-primary: 214 55% 36%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 25% 95%;
+    --sidebar-accent-foreground: 215 28% 18%;
+    --sidebar-border: 214 22% 88%;
+    --sidebar-ring: 214 55% 36%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Public Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+
+  h1, h2, h3 {
+    letter-spacing: -0.015em;
+  }
+}
+
+@layer utilities {
+  .glass-card {
+    @apply bg-card border border-border rounded-xl shadow-sm;
+  }
+
+  .gov-panel {
+    @apply bg-white border border-[#dae1ea] border-t-4 border-t-[#29568f] rounded-xl shadow-sm;
+  }
+
+  .gradient-text {
+    @apply text-[#dca72c];
+  }
+}
